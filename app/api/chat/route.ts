@@ -38,7 +38,7 @@ export async function POST(request: Request) {
 
   // PASO 3: generar respuesta con contexto
   const result = streamText({
-    model: ollama('llama3.2'),
+    model: ollama.chat('llama3.2'),
     system: `Eres un asistente. Responde ÚNICAMENTE usando la información del contexto.
 Si la respuesta no está en el contexto, responde: "No tengo información sobre eso en los documentos."
 
